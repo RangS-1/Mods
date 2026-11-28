@@ -1,0 +1,26 @@
+-- RangS Basic License
+
+This Undertale Fangame was made using Create Your Frisk 0.6.4.
+Create Your Frisk (CYF) is the intellectual property of RhenaudTheLukark
+
+Description:
+The nextwaves attack is random, and maybe almost no way to no hit on mobile
+"Heya Kid, why are you coming here?"
+
+Rules:
+You must not copy, transfer, adapt, merge, remove or modify this fangame
+
+Warning:
+-Item B.Pie it's noob mode item :V
+-No hit Item is usefull in the first turn
+
+Special Thanks:
+Create Your frisk		: RhenaudTheLukark
+Music 			: Altertale (NITRO remix)
+Inspirating 			: Hand Drawn Sans Comment in my Tik Tok Video :)
+Tutorial 			: The Creator
+Waves Attack		: RangS
+Sans Sprite 			: Hand Drawn Sans
+
+Close this license and accept the rules
+Thanks for you taking the time to read this License, we really appreciate you

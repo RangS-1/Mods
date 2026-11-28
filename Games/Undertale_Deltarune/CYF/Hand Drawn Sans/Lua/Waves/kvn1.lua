@@ -1,0 +1,25 @@
+Arena.Resize(60, 30)
+Encounter.SetVar("wavetimer", 8)
+bullet2 = CreateProjectile("bonelrs", -10, 210)
+bullet3 = CreateProjectile("bonelrs", 10, 330)
+bullet4 = CreateProjectile("bonelrs", -10, 450)
+bullet5 = CreateProjectile("bonelrs", 10, 570)
+bullet6 = CreateProjectile("bonelrs", -10, 690)
+bullet7 = CreateProjectile("bonelrs", 10, 810)
+bullet8 = CreateProjectile("bonelrs", 1120, -60)
+bullet9 = CreateProjectile("bonelrs", -1020, -40)
+
+function Update()
+	bullet2.Move(0, -5)
+	bullet3.Move(0, -5)
+	bullet4.Move(0, -5)
+	bullet5.Move(0, -5)
+	bullet6.Move(0, -5)
+	bullet7.Move(0, -5)
+	bullet8.Move(-5, 0)
+	bullet9.Move(5, 0)
+end
+
+function OnHit()
+	Player.Hurt(2, 0.01)
+end
